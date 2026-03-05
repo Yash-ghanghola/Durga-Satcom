@@ -1,0 +1,1043 @@
+body {
+      margin: 0;
+      padding: 0%;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+      /* font-family: 'Poppins', sans-serif; */
+      /* background: #e6edf2; */
+    }
+ /* Navbar Container */
+    nav {
+       background: #FA7B1A;
+      /* box-shadow: 0 2px 4px rgba(0,0,0,0.2); */
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Navbar Links */
+    .nav-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links li {
+      position: relative;
+      border-left: 1px solid rgba(16, 3, 3, 0.3);
+      border-right: 1px solid rgba(0, 0, 0, 0.2);
+    }
+    .nav-links li:first-child {
+      border-left: none;
+    }
+    .nav-links li:last-child {
+      border-right: none;
+    }
+
+    .nav-links a {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      padding: 14px 22px;
+      color :#000;
+      font-weight: bold;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      background: rgba(255,255,255,0.2);
+    }
+
+    /* Arrow Icon */
+    .nav-links .has-dropdown > a::after {
+      content: "▼";
+      font-size: 12px;
+      margin-left: 4px;
+    }
+
+    /* Dropdown Menu */
+    .dropdown {
+      display: none;
+      position: absolute;
+      top: 100%;
+      left: 0;
+       background: #fff;
+      min-width: 180px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      flex-direction: column;
+      z-index: 1000;
+    }
+
+    .dropdown a {
+      padding: 10px 16px;
+      text-align: left;
+      font-weight: normal;
+    }
+
+    .nav-links li:hover > .dropdown {
+      display: flex;
+    }
+
+    /* Hamburger Button */
+    .menu-toggle {
+      display: none;
+      font-size: 26px;
+      color :#000;
+      background: none;
+      border: none;
+      cursor: pointer;
+      margin: 10px;
+    }
+
+/* responsive nav-bar */
+@media (max-width: 1111px) {
+  .nav-links a {
+    padding: 12px 16px;  /* थोड़ा छोटा padding ताकि items fit हो जाएं */
+    font-size: 15px;
+  }
+}
+@media (max-width: 945px) {
+  .nav-links a {
+    padding: 8px 12px;   /* और छोटा padding */
+    font-size: 14px;     /* text छोटा */
+  }
+}
+    
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+      }
+      .nav-links li {
+        border: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.3);
+      }
+      .nav-links li:first-child {
+        border-top: none;
+      }
+      .nav-links.active {
+        display: flex;
+      }
+      .menu-toggle {
+        display: block;
+      }
+      /* Mobile Dropdown */
+      .dropdown {
+        position: static;
+        box-shadow: none;
+      }
+      .nav-links li:hover > .dropdown {
+        display: none; /* disable hover */
+      }
+      .nav-links li.open > .dropdown {
+        display: flex;
+      }
+    }
+
+
+
+    /* header section */
+ 
+
+   /* ===== HEADER ===== */
+.header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 20px;
+  background: #fff;
+  border-bottom: 1px solid #ccc;
+  flex-wrap: wrap; /* Make header items wrap on smaller screens */
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  height: 80px;
+  max-width: 100%; /* Ensure logo scales on smaller screens */
+}
+
+.logo-text {
+  font-size: 25px;
+  font-weight: bold;
+  color: #004080;
+  font-family: 'Poppins', sans-serif;
+}
+
+.logo-text span {
+  display: block;
+  font-size: 14px;
+  color: #333;
+  font-style: italic;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap; /* Wrap buttons/icons on small screens */
+}
+
+.profile-btn {
+  background: #FA7B1A;
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+}
+.profile-btn:hover {
+  background: #83400d;
+}
+
+.social-icons a {
+  text-decoration: none;
+  font-size: 27px;
+  margin: 0 8px;
+  transition: 0.3s;
+}
+.social-icons a .fa-facebook { color: #1877F2; }
+.social-icons a .fa-linkedin { color: #0A66C2; }
+.social-icons a .fa-twitter { color: #000000; }
+.social-icons a .fa-instagram { color: #E1306C; }
+
+.social-icons a:hover i {
+  transform: scale(1.2);
+  transition: 0.3s;
+}
+
+
+
+/* container page ki starting yha se h */
+
+/* Container */
+/* Container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Services Column */
+.services {
+  flex: 1 1 250px;
+  background: #f7f9fc;
+  padding: 35px 25px 25px 35px;
+  border-radius: 14px;
+  box-shadow: 0 12px 25px rgba(0,0,0,0.1);
+ position: sticky;
+  top: 20px;   
+  height: fit-content;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+@media (max-width: 992px) {
+  .services {
+    flex: 1 1 100%;
+    position: relative;   
+    top: auto;
+    margin-bottom: 20px;  
+  }
+}
+
+.services:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 30px rgba(0,0,0,0.12);
+}
+
+.services h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #0d3c61;
+  position: relative;
+}
+
+/* Decorative underline below Services heading */
+.services h2::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: #1a73e8;
+  margin-top: 8px;
+  border-radius: 2px;
+}
+
+/* Services list */
+.services ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 25px;
+}
+
+.services ul li {
+  margin-bottom: 15px;
+  position: relative;
+}
+
+/* Anchor styling */
+.services ul li a {
+  text-decoration: none;
+  color: #034047;
+  font-weight: 500;
+  display: block;
+  padding-left: 24px; /* space for arrow */
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+/* Arrow always visible */
+.services ul li a::before {
+  content: '→';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #1a73e8;
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+/* Hover effect */
+.services ul li a:hover {
+  color: #0b3d91; /* darker shade */
+  font-weight: 650;
+}
+
+.services ul li a:hover::before {
+  color: #0b3d91; /* arrow also darker */
+}
+
+/* ---------------- Responsive Breakpoints ---------------- */
+
+/* Tablets (≤ 992px) */
+@media (max-width: 992px) {
+  .services {
+    padding: 25px 20px;
+  }
+
+  .services h2 {
+    font-size: 24px;
+  }
+
+  .services ul li a {
+    font-size: 15px;
+    padding-left: 22px;
+  }
+
+  .services ul li a::before {
+    font-size: 14px;
+  }
+}
+
+/* Mobiles (≤ 768px) */
+@media (max-width: 768px) {
+  .services {
+    padding: 20px 18px;
+  }
+
+  .services h2 {
+    font-size: 22px;
+  }
+
+  .services ul li a {
+    font-size: 14px;
+    padding-left: 20px;
+  }
+
+  .services ul li a::before {
+    font-size: 13px;
+  }
+}
+
+/* Small phones (≤ 480px) */
+@media (max-width: 480px) {
+  .services {
+    padding: 18px 15px;
+    border-radius: 10px;
+  }
+
+  .services h2 {
+    font-size: 20px;
+  }
+
+  .services ul li {
+    margin-bottom: 12px;
+  }
+
+  .services ul li a {
+    font-size: 13px;
+    padding-left: 18px;
+  }
+
+  .services ul li a::before {
+    font-size: 12px;
+  }
+}
+
+/* About Us Column */
+.about-section {
+  flex: 2 1 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  max-height: 300px;
+}
+
+/* form wala part */
+
+
+ .career-container {
+  max-width: 1200px;
+  margin: 30px auto;
+  display: flex;
+   color: #0d3c61;
+  background: #fff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+  flex-wrap: wrap; /* responsive ke liye */
+}
+
+/* Left Form Section */
+.career-form {
+  flex: 1;              /* equal width */
+  min-width: 320px;     /* mobile ke liye shrink na ho */
+  padding-right: 30px;
+  border-right: 2px solid #ddd;  /* border form ke right side */
+}
+
+/* Right Text Section */
+.career-text {
+  flex: 1;              /* equal width */
+  min-width: 320px;
+  padding-left: 30px;
+}
+
+/* Form Styling */
+.career-form h2 {
+  margin-bottom: 15px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 5px;
+   color: #0d3c61;
+}
+.career-form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: bold;
+}
+.career-form input,
+.career-form select,
+.career-form textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.career-form textarea {
+  height: 100px;
+  resize: none;
+}
+.career-form button {
+  margin-top: 15px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.career-form .submit {
+  background: #0073e6;
+  color: #fff;
+  margin-right: 10px;
+}
+.career-form .reset {
+  background: #ccc;
+}
+
+/* Text Section */
+.career-text h3 {
+ color: #0d3c61;
+  margin-top: 0;
+}
+.career-text ul {
+  margin: 0;
+  padding: 0 15px;
+}
+.career-text li {
+  margin-bottom: 10px;
+}
+.career-text a {
+  color: #0073e6;
+  text-decoration: none;
+}
+.career-text a:hover {
+  text-decoration: underline;
+}
+
+/* popup message */
+
+/* Popup Overlay */
+.popup {
+  display: none; /* hidden by default */
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.6); /* dark overlay */
+  backdrop-filter: blur(3px);
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+  padding: 15px;
+}
+
+/* Popup Content */
+.popup-content {
+  background: linear-gradient(135deg, #ffffff, #f9f9ff);
+  border-radius: 16px;
+  padding: 30px 25px;
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  animation: fadeInUp 0.4s ease;
+  position: relative;
+}
+
+/* Heading */
+.popup-content h2 {
+  color: #28a745;
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+/* Paragraph */
+.popup-content p {
+  font-size: 1rem;
+  margin-bottom: 20px;
+  color: #0d3c61;
+}
+
+/* Unique ID highlight */
+#uniqueId {
+    color: #0d3c61;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+/* OK Button */
+.popup-content button {
+  background: linear-gradient(135deg, #0073e6, #005bb5);
+  color :#000;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.popup-content button:hover {
+  background: linear-gradient(135deg, #005bb5, #003f88);
+  transform: scale(1.05);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(30px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .popup-content {
+    max-width: 90%;
+    padding: 20px;
+  }
+  .popup-content h2 {
+    font-size: 1.3rem;
+  }
+  .popup-content p {
+    font-size: 0.95rem;
+  }
+  .popup-content button {
+    font-size: 0.9rem;
+    padding: 10px 18px;
+  }
+}
+
+
+/* 📱 Responsive */
+@media (max-width: 900px) {
+  .career-container {
+    flex-direction: column;
+  }
+  .career-form {
+    border-right: none;               /* vertical border हटेगा */
+    border-bottom: 2px solid #ddd;    /* अब नीचे horizontal border */
+    padding-right: 0;
+    padding-bottom: 20px;
+  }
+  .career-text {
+    padding-left: 0;
+    padding-top: 20px;
+  }
+}
+
+
+
+
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+  .container {
+    gap: 30px;
+  }
+
+  .services {
+    padding: 25px 20px;
+  }
+
+  .about-section {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .services, .about-section {
+    flex: 1 1 100%;
+  }
+
+  .services ul li a::after {
+    right: -15px;
+  }
+
+  .about h2 {
+    font-size: 24px;
+  }
+
+  .about h3 {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 15px;
+    gap: 20px;
+  }
+
+  .services {
+    padding: 20px 15px;
+  }
+
+  .services h2 {
+    font-size: 22px;
+  }
+
+  .services ul li {
+    margin-bottom: 10px;
+  }
+
+  .services ul li a::after {
+    right: -12px;
+  }
+
+  .about h2 {
+    font-size: 22px;
+  }
+
+  .about h3 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .services, .about-section {
+    padding: 15px;
+  }
+
+  .services h2 {
+    font-size: 20px;
+  }
+
+  .about h2 {
+    font-size: 20px;
+  }
+
+  .about h3 {
+    font-size: 16px;
+  }
+
+  .services ul li a::after {
+    right: -10px;
+  }
+}
+
+
+/* RESPONSIVE */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ===== FOOTER ===== */
+
+ hr {
+  width: 100px;
+  height: 3px;
+  background: #003366;;
+  border: none;
+  margin: 10px auto;
+}
+
+.branches {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #f4f8fb, #eef2f7);
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.branches h2 {
+  font-size: 2.4rem;
+  margin-bottom: 50px;
+  color: #003366;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.branches-row{
+display:flex;
+justify-content:center;
+gap:40px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.branch-card{
+  background:#f2f2f2;
+  border-radius:20px;
+  padding:30px;
+  width:330px;
+
+  box-shadow:0 18px 35px rgba(0,0,0,0.12);
+  text-align:left;
+
+  border-top:6px solid #FA7B1A;
+
+  transition:.35s ease;
+}
+
+/* hover */
+
+.branch-card:hover{
+  transform:translateY(-8px);
+  box-shadow:0 25px 55px rgba(0,0,0,0.18);
+}
+
+/* heading */
+
+.branch-card h3{
+  font-size:22px;
+  color:#0b3d68;
+  margin-bottom:14px;
+}
+
+/* text */
+
+.branch-card p{
+  font-size:15px;
+  color:#444;
+  line-height:1.7;
+  margin-bottom:10px;
+}
+
+/* contact title */
+
+.branch-card strong{
+  display:block;
+  margin-top:12px;
+  margin-bottom:6px;
+}
+
+/* email links */
+
+.branch-card a{
+  color:#1a5cff;
+  text-decoration:none;
+}
+
+.branch-card a:hover{
+  text-decoration:underline;
+}
+
+
+
+/* foooter k niche wala part */
+
+ footer {
+       background: #FA7B1A;
+      /* box-shadow: 0 2px 4px rgba(0,0,0,0.2); */
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+      color: #fff;
+      padding: 20px 50px;
+      position: relative;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 15px;
+    }
+
+    .footer-links a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    /* Social icons separate class */
+    .footer-social {
+      display: flex;
+      gap: 15px;
+       
+
+    }
+
+    .footer-social a {
+      color: #fff;
+      font-size: 22px;
+      text-decoration: none;
+    }
+
+    .footer-bottom {
+      text-align: center;
+      margin-top: 15px;
+      font-size: 14px;
+    }
+
+    /* Scroll to top button */
+    #scrollTopBtn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #105380;
+      color: #fff;
+      border: none;
+      border-radius: 50%;
+      padding: 10px 14px;
+      font-size: 18px;
+      cursor: pointer;
+      display: none;
+    }
+
+    /* Webmail Modal */
+   .modal {
+  display: none;
+  position: fixed;
+  z-index: 1000;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(3px); /* thoda blur background */
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+/* Modal animation */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-content {
+  background: linear-gradient(135deg, #ffffff, #f3f7f9);
+  padding: 30px 25px;
+  border-radius: 12px;
+  width: 320px;
+  text-align: center;
+  color: #333;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+  transform: scale(0.9);
+  animation: popIn 0.3s ease-in-out forwards;
+}
+
+/* content animation */
+@keyframes popIn {
+  to { transform: scale(1); }
+}
+
+.modal-content h3 {
+  margin-bottom: 15px;
+  font-size: 20px;
+  color: #034047;
+}
+
+.modal-content input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #d1d1d1;
+  border-radius: 6px;
+  outline: none;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.modal-content input:focus {
+  border-color: #034047;
+  box-shadow: 0 0 6px rgba(3,64,71,0.4);
+}
+
+.modal-content button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #034047, #105380);
+  border: none;
+  color: #fff;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.modal-content button:hover {
+  background: linear-gradient(135deg, #105380, #034047);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.close-btn {
+  position: absolute;
+  right: 15px;
+  top: 10px;
+  font-size: 22px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #ff4d4d;
+  transition: 0.3s;
+}
+
+.close-btn:hover {
+  color: #b30000;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .footer-column {
+    padding: 0 15px;
+  }
+  .footer-bottom-row {
+    padding: 15px 15px;
+  }
+}
+
+@media (max-width: 992px) {
+  .footer {
+    flex-direction: column;
+  }
+  .footer-column {
+    border-right: none;
+    padding: 10px 0;
+  }
+  .footer-bottom-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .social-icons {
+    margin-top: 10px;
+  }
+  
+}
+
+@media (max-width: 768px) {
+  
+  .header {
+    justify-content: center;
+  }
+  .logo-text {
+    text-align: center;
+  }
+  .header-right {
+    justify-content: center;
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .logo img {
+    height: 60px;
+  }
+  .profile-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+  .social-icons a {
+    font-size: 16px;
+    width: 25px;
+    height: 25px;
+    line-height: 25px;
+  }
+  
+}
